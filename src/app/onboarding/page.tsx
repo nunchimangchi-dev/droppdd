@@ -16,6 +16,9 @@ export default async function OnboardingPage({
   if (!session?.user?.id) {
     redirect("/signin");
   }
+  if (!session?.user?.username) {
+    redirect("/choose-username");
+  }
 
   const userId = session.user.id;
 
