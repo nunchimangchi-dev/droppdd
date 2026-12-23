@@ -2136,7 +2136,7 @@ bottom nav still crowds 9-10 tabs into phone width.
 
 ## 2026-09-09: Mobile authenticated-app pass, batch 1
 
-the owner tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the core authenticated app: check-in, streak, dashboard, leaderboard were not just rough but unusable. Two global blockers had to be fixed before he could even produce a per-screen list. Invites are held until the authenticated app works on mobile.
+The owner tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the core authenticated app: check-in, streak, dashboard, leaderboard were not just rough but unusable. Two global blockers had to be fixed before he could even produce a per-screen list. Invites are held until the authenticated app works on mobile.
 
 ### Changes (branch fix/mobile-app-batch1)
 
@@ -2145,7 +2145,7 @@ the owner tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the
 
 ### Not in this batch
 
-Per-screen functional fixes (dashboard grid, check-in form, leaderboard table). the owner produces that ranked list after re-testing on the device with a usable app.
+Per-screen functional fixes (dashboard grid, check-in form, leaderboard table). The owner produces that ranked list after re-testing on the device with a usable app.
 
 ### Verification
 
