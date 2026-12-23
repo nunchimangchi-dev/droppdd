@@ -18,7 +18,7 @@ Out of scope here: the V2 notification dial (frequency levels), streak-at-risk n
 - Notification text is generic. No health, weight, streak or food data in a payload.
 - Separate VAPID keys per environment (local, staging, prod). A subscription is bound to the public key that created it, so staging and prod keys must never be shared.
 
-## Decisions (settled 2026-10-16, Warren)
+## Decisions (settled 2026-10-16, the owner)
 
 1. **Day boundary: keep UTC day semantics unchanged.** The reminder uses the same "has a check-in for the current UTC day" predicate the app uses everywhere (`src/lib/streak.ts`, `src/lib/ai-limits.ts`). Reminder times a user can choose are restricted to the window where that predicate matches their local day (for a Pacific user, roughly local morning through mid-afternoon), with a note in the UI. No streak, wager, rest-day or AI-cap behavior changes. The real fix, a per-user timezone with local-midnight day boundaries, is separate future work.
 2. **No default reminder time.** The user picks a time when enabling reminders, which is also the consent moment.
@@ -108,7 +108,7 @@ Add the two back-relations on `User`. Additive only: no existing column changes,
 
 1. Cloud session produces the PR, reviewed locally against the acceptance criteria.
 2. Staging: new VAPID keys, migrate, deploy, test on a real iPhone including the reminder timer.
-3. Prod: review the migration, generate prod keys, deploy, create the timer, enable for Warren only first, then open the control to everyone.
+3. Prod: review the migration, generate prod keys, deploy, create the timer, enable for the owner only first, then open the control to everyone.
 
 ## Risks and unknowns
 

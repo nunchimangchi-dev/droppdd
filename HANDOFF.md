@@ -1958,7 +1958,7 @@ parsed or enforced - same spirit as the optional weight field.
 
 Marketing copy (`/signin`, `/why`, the umbrella tagline, the persona-4
 "recomp" proof story) is deliberately NOT touched here - that's the
-positioning work Warren is doing with the Pitch session. The product
+positioning work the owner is doing with the Pitch session. The product
 supports four personas now; the messaging catches up separately.
 
 ### Changes
@@ -2038,7 +2038,7 @@ CHECK-IN A DAY".
 Added the Cloudflare Web Analytics beacon to the root layout so real
 external-visitor pageviews are actually counted going forward.
 
-Background: Warren (via ops) asked how many real visitors droppdd has had.
+Background: the owner (via ops) asked how many real visitors droppdd has had.
 Cloudflare's free plan only retains 24h of per-hostname edge analytics, and
 no RUM beacon was installed, so there was no historical real-visitor count
 to pull. The 24h snapshot was ~800 edge requests / ~5-6 distinct browser
@@ -2136,7 +2136,7 @@ bottom nav still crowds 9-10 tabs into phone width.
 
 ## 2026-09-09: Mobile authenticated-app pass, batch 1
 
-Warren tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the core authenticated app: check-in, streak, dashboard, leaderboard were not just rough but unusable. Two global blockers had to be fixed before he could even produce a per-screen list. Invites are held until the authenticated app works on mobile.
+The owner tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the core authenticated app: check-in, streak, dashboard, leaderboard were not just rough but unusable. Two global blockers had to be fixed before he could even produce a per-screen list. Invites are held until the authenticated app works on mobile.
 
 ### Changes (branch fix/mobile-app-batch1)
 
@@ -2145,11 +2145,11 @@ Warren tested droppdd on an iPhone 17 Pro Max (Firefox) and could not use the co
 
 ### Not in this batch
 
-Per-screen functional fixes (dashboard grid, check-in form, leaderboard table). Warren produces that ranked list after re-testing on the device with a usable app.
+Per-screen functional fixes (dashboard grid, check-in form, leaderboard table). The owner produces that ranked list after re-testing on the device with a usable app.
 
 ### Verification
 
-npm run lint and npm run build pass (26/26 static pages). The @media (max-width:767px) block is confirmed in the shipped CSS bundle. Dash-clean. Pixel-level mobile verification is Warren's on the 17 Pro Max this round: the Chrome tooling here cannot emulate a mobile viewport, and the changed screens are auth-gated so they cannot be smoke-tested unauthenticated.
+npm run lint and npm run build pass (26/26 static pages). The @media (max-width:767px) block is confirmed in the shipped CSS bundle. Dash-clean. Pixel-level mobile verification is the owner's on the 17 Pro Max this round: the Chrome tooling here cannot emulate a mobile viewport, and the changed screens are auth-gated so they cannot be smoke-tested unauthenticated.
 
 ## 2026-09-15: NUNCHI-BOARD metrics export (machine-to-machine)
 
@@ -2157,7 +2157,7 @@ Picks up the pivot from the abandoned 2026-09-14 session ("Tailscale SSH
 access control"), which dead-ended trying to grant box an unattended
 Tailscale SSH ACL exception (two rejected `src` syntaxes) instead of
 building this. An external dashboard consumer wants droppdd's streak and
-weight-goal-% for the board Warren annotates on his tablet.
+weight-goal-% for the board the owner annotates on his tablet.
 
 ### Changes (branch feature/nunchi-board-metrics-export)
 

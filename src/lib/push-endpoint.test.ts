@@ -17,7 +17,7 @@ test("rejects non-https, credentials and odd ports", () => {
 
 test("rejects internal and attacker hosts", () => {
   assert.equal(isAllowedPushEndpoint("https://localhost/x"), false);
-  assert.equal(isAllowedPushEndpoint("https://192.168.10.15/x"), false);
+  assert.equal(isAllowedPushEndpoint("https://192.168.1.10/x"), false);
   assert.equal(isAllowedPushEndpoint("https://example.com/x"), false);
 });
 
